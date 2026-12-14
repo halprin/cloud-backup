@@ -8,7 +8,7 @@ require (
 	github.com/aws/aws-sdk-go-v2 v1.49.1
 	github.com/aws/aws-sdk-go-v2/config v1.33.30
 	github.com/aws/aws-sdk-go-v2/service/s3 v1.118.1
-	github.com/klauspost/pgzip v1.3.0
+	github.com/klauspost/pgzip v1.3.1
 	github.com/teris-io/cli v1.0.1
 	gopkg.in/yaml.v3 v3.0.1
 )
@@ -30,5 +30,5 @@ require (
 	github.com/aws/aws-sdk-go-v2/service/ssooidc v1.45.0 // indirect
 	github.com/aws/aws-sdk-go-v2/service/sts v1.56.1 // indirect
 	github.com/aws/smithy-go v1.29.0 // indirect
-	github.com/klauspost/compress v1.20.3 // indirect
+	github.com/klauspost/compress v1.21.0 // indirect
 )
